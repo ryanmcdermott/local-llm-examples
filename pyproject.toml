@@ -1,0 +1,15 @@
+[project]
+name = "local-llm-pi"
+version = "0.1.0"
+description = "Local CPU LLM running on Raspberry Pi using llama.cpp"
+requires-python = ">=3.11,<3.13"
+
+dependencies = ["llama-cpp-python>=0.3.16", "requests>=2.32.5"]
+
+[tool.uv]
+# Prefer building wheels locally (important on ARM)
+compile-bytecode = true
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,71 @@
+*.gguf
+# TTS Model
+*.onnx*
+
+# ----------------------------
+# uv / Python environments
+# ----------------------------
+.venv/
+__pypackages__/
+
+# uv caches
+.uv/
+.uv-cache/
+
+# ----------------------------
+# Python bytecode / cache
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ----------------------------
+# Build / distribution artifacts
+# ----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ----------------------------
+# Test / coverage
+# ----------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ----------------------------
+# Type checking / linters
+# ----------------------------
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# ----------------------------
+# Jupyter / notebooks
+# ----------------------------
+.ipynb_checkpoints/
+
+# ----------------------------
+# Logs / runtime
+# ----------------------------
+*.log
+*.pid
+
+# ----------------------------
+# IDE / editor
+# ----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------------
+# OS
+# ----------------------------
+.DS_Store
+Thumbs.db
